@@ -1,0 +1,16 @@
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+
+# OS / Logs
+.DS_Store
+Thumbs.db
+*.log
